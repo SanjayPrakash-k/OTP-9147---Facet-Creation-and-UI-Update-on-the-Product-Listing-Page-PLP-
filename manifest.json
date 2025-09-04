@@ -1,0 +1,78 @@
+{
+    "name": "Facet",
+    "fantasyName": "Facet",
+    "vendor": "JJ",
+    "version": "1.0.0",
+    "type": "extension",
+    "target": "SCA,SCS",
+    "target_version": {
+        "SCA": " ",
+        "SCS": " "
+    },
+    "description": "Extension for creating custom facet that align at the top.",
+    "skins": [],
+    "assets": {
+        "img": {
+            "files": []
+        },
+        "fonts": {
+            "files": []
+        },
+        "services": {
+            "files": [
+                "services/Facet.Service.ss"
+            ]
+        }
+    },
+    "configuration": {
+        "files": [
+            "Modules/Facet/Configuration/Facet.json"
+        ]
+    },
+    "sass": {
+        "entry_points": {
+            "shopping": "Modules/Facet/Sass/_facet-facet.scss"
+        },
+        "files": [
+            "Modules/Facet/Sass/_facet-facet.scss"
+        ]
+    },
+    "templates": {
+        "application": {
+            "shopping": {
+                "files": [
+                    "Modules/Facet/Templates/jj_facet_facet.tpl",
+                    "Modules/Facet/Templates/jj_facet_navigation.tpl"
+                ]
+            }
+        }
+    },
+    "javascript": {
+        "entry_points": {
+            "shopping": "Modules/Facet/JavaScript/JJ.Facet.Facet.js"
+        },
+        "application": {
+            "shopping": {
+                "files": [
+                    "Modules/Facet/JavaScript/JJ.Facet.Facet.js",
+                    "Modules/Facet/JavaScript/Facet.View.js",
+                    "Modules/Facet/JavaScript/JJ.Facet.Facet.Model.js",
+                    "Modules/Facet/JavaScript/JJ.Facet.Facet.SS2Model.js"
+                ]
+            }
+        }
+    },
+    "ssp-libraries": {
+        "entry_point": "Modules/Facet/SuiteScript/JJ.Facet.Facet.js",
+        "files": [
+            "Modules/Facet/SuiteScript/JJ.Facet.Facet.js",
+            "Modules/Facet/SuiteScript/Facet.ServiceController.js"
+        ]
+    },
+    "local_folder": "Workspace\\Facet",
+    "suitescript2": {
+        "files": [
+            "Modules/Facet/SuiteScript2/Facet.Service.ss"
+        ]
+    }
+}

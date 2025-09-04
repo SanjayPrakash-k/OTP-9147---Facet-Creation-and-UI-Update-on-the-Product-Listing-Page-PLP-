@@ -1,0 +1,13 @@
+{
+    "type": "object",
+    "properties": { 
+        "Facet.config": {
+            "group": "extensions",
+            "subtab": "Facet_subtab",
+            "type": "string",
+            "title": "Facet_Title",
+            "description": "Config description example",
+            "default": "Default config example"
+        }
+    }
+}

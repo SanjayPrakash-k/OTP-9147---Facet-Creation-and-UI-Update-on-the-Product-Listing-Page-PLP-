@@ -1,0 +1,58 @@
+/*
+	Sass Application Entry Point
+	Link all your sass dependencies in the right order
+
+	Example:
+	@import "other-sass-file.scss";
+	@import "../../<other module>/Sass/other-sass-file.scss";
+*/ 
+
+.facet-main-container {
+    background-color: #F4F4F4;
+    width: 1184px;
+    height: auto;
+    border: none;
+    display: flex;
+    flex-direction: row;
+    padding-left: 160px;
+    position: relative;	
+    gap: 40px;
+    margin: 10px 0 20px 0;
+}
+
+// Override the "Narrow By" title to hide
+.facets-faceted-navigation-title {
+    display: none; 
+}
+
+.facets-faceted-navigation-item-facet-optionlist{
+	display: flex;
+	flex-wrap: wrap;
+
+	li {
+		padding: 10px;
+	}
+
+	a:hover {
+		color: #E41E27;
+	}
+}
+
+.facets-faceted-navigation-item-facet-group-expander {
+    display: flex;
+    align-items: center;
+    gap: 8px; 
+    text-decoration: none;
+}
+
+.facets-faceted-navigation-item-facet-group h4 {
+    font-family: "Neue Helvetica";
+}
+
+.facets-faceted-navigation-item-facet-group-expander.collapsed .facets-faceted-navigation-item-facet-group-expander-icon::before {
+    content: '+';
+}
+
+.facets-faceted-navigation-item-facet-group-expander:not(.collapsed) .facets-faceted-navigation-item-facet-group-expander-icon::before {
+    content: '-';
+}
